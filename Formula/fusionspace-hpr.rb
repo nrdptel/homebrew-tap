@@ -10,25 +10,25 @@ class FusionspaceHpr < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nrdptel/fusionspace-eridanus/releases/download/v0.2.0/fusionspace-hpr-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "5e85b0b01d0e81bc63347d9ded52ef421f2a2419b08746d30d97a59c78afa330"
+      url "https://github.com/nrdptel/fusionspace-eridanus/releases/download/v0.2.1/fusionspace-hpr-0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "0399209fc2c1e8c160cba22212a9de5fbcfc89d92bf7683a0dbb5ee99086fd1b"
     end
 
     on_intel do
-      url "https://github.com/nrdptel/fusionspace-eridanus/releases/download/v0.2.0/fusionspace-hpr-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "25ac4426294d526d2a6b56931dfef87746d3121765ce9d0808ac627fe54a929c"
+      url "https://github.com/nrdptel/fusionspace-eridanus/releases/download/v0.2.1/fusionspace-hpr-0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "d0e9f9f036de7ba485eb963111a32a83a460319dfcb0a985e8ddb9341bed8cea"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nrdptel/fusionspace-eridanus/releases/download/v0.2.0/fusionspace-hpr-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0b825870920daf33778346d5f62198209954ca26a51356f3bfd3663d1ff0e1b7"
+      url "https://github.com/nrdptel/fusionspace-eridanus/releases/download/v0.2.1/fusionspace-hpr-0.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "be45c2e97fb6ee96dddd59f6d69149bb1b123da914fb3764a6ba7bb13282a140"
     end
 
     on_intel do
-      url "https://github.com/nrdptel/fusionspace-eridanus/releases/download/v0.2.0/fusionspace-hpr-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a1001b31abe7bf57b516d6df5756bee77f33f71d5c150a75139d079ad1022905"
+      url "https://github.com/nrdptel/fusionspace-eridanus/releases/download/v0.2.1/fusionspace-hpr-0.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "50473433133b546584542c485ab65baabcbaecf39adc51e1cfe3f6382a20fb8c"
     end
   end
 
